@@ -1,0 +1,90 @@
+{
+  "title": "Procurement Market Briefs | Signal & Structure",
+  "voice_note": "Each scene is one narration take (narration/scene_<id>.mp3 with character timings); each cue is one subtitle. 'caption' overrides the subtitle text. 'hold' adds seconds at the end of a scene.",
+  "scenes": [
+    {
+      "id": "problem",
+      "cues": [
+        {
+          "id": "01",
+          "text": "Market data for sourcing is scattered across agencies and goes stale fast."
+        },
+        {
+          "id": "02",
+          "text": "Procurement Market Briefs turns it into one-page briefs, rebuilt monthly in English and Portuguese."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "cues": [
+        {
+          "id": "03",
+          "text": "Three public sources feed it: central bank exchange rates, U.S. producer prices and Brazilian imports."
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "cues": [
+        {
+          "id": "04",
+          "text": "Each month, GitHub Actions runs the tests, fetches the data and commits a new edition."
+        },
+        {
+          "id": "05",
+          "text": "When a source is late, the page says so."
+        }
+      ]
+    },
+    {
+      "id": "brief",
+      "cues": [
+        {
+          "id": "06",
+          "text": "Every number and headline is computed from the data."
+        },
+        {
+          "id": "07",
+          "text": "The November edition shows aircraft parts imports up eleven and a half percent, and U.S. avionics producer prices up twenty-two point six percent.",
+          "caption": "The November edition shows aircraft parts imports up 11.5%, and U.S. avionics producer prices up 22.6%."
+        }
+      ]
+    },
+    {
+      "id": "findings",
+      "cues": [
+        {
+          "id": "08",
+          "text": "The actions follow: index-linked avionics renewals, and a fresh look at currency assumptions."
+        },
+        {
+          "id": "09",
+          "text": "The EV brief shows electrified car imports up one hundred sixty-five percent, ninety-three percent from China.",
+          "caption": "The EV brief shows electrified car imports up 165%, 93% from China."
+        }
+      ]
+    },
+    {
+      "id": "synthetic",
+      "cues": [
+        {
+          "id": "10",
+          "text": "Four companion reports run on labeled synthetic data, so their figures show the method, not real results."
+        }
+      ],
+      "hold": 0.2
+    },
+    {
+      "id": "close",
+      "cues": [
+        {
+          "id": "11",
+          "text": "Procurement Market Briefs. Signal and Structure.",
+          "caption": "Procurement Market Briefs. Signal & Structure."
+        }
+      ],
+      "hold": 0.8
+    }
+  ]
+}

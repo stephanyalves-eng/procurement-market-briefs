@@ -1,0 +1,66 @@
+{
+  "duration_s": 67.554,
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "narration": "ElevenLabs voice 'Stephany's clone' (eleven_multilingual_v2, one take per scene)",
+  "cues": [
+    {
+      "id": "01",
+      "start": 0.4,
+      "end": 4.812
+    },
+    {
+      "id": "02",
+      "start": 4.893,
+      "end": 10.988
+    },
+    {
+      "id": "03",
+      "start": 11.838,
+      "end": 19.454
+    },
+    {
+      "id": "04",
+      "start": 20.304,
+      "end": 25.447
+    },
+    {
+      "id": "05",
+      "start": 25.482,
+      "end": 28.106
+    },
+    {
+      "id": "06",
+      "start": 28.956,
+      "end": 31.858
+    },
+    {
+      "id": "07",
+      "start": 31.917,
+      "end": 40.984
+    },
+    {
+      "id": "08",
+      "start": 41.834,
+      "end": 47.465
+    },
+    {
+      "id": "09",
+      "start": 47.755,
+      "end": 55.394
+    },
+    {
+      "id": "10",
+      "start": 56.245,
+      "end": 62.514
+    },
+    {
+      "id": "11",
+      "start": 63.564,
+      "end": 66.304
+    }
+  ]
+}
