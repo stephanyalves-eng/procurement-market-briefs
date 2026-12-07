@@ -1,0 +1,72 @@
+1
+00:00:00,400 --> 00:00:04,853
+Market data for sourcing is scattered
+across agencies and goes stale fast.
+
+2
+00:00:04,893 --> 00:00:08,971
+Procurement Market Briefs turns it
+into one-page briefs, rebuilt
+
+3
+00:00:08,971 --> 00:00:11,138
+monthly in English and Portuguese.
+
+4
+00:00:11,838 --> 00:00:17,374
+Three public sources feed it: central
+bank exchange rates, U.S. producer
+
+5
+00:00:17,374 --> 00:00:19,604
+prices and Brazilian imports.
+
+6
+00:00:20,304 --> 00:00:25,442
+Each month, GitHub Actions runs the tests,
+fetches the data and commits a new edition.
+
+7
+00:00:25,482 --> 00:00:28,256
+When a source is late, the page says so.
+
+8
+00:00:28,956 --> 00:00:31,877
+Every number and headline
+is computed from the data.
+
+9
+00:00:31,917 --> 00:00:38,062
+The November edition shows aircraft
+parts imports up 11.5%, and U.S.
+
+10
+00:00:38,062 --> 00:00:41,134
+avionics producer prices up 22.6%.
+
+11
+00:00:41,834 --> 00:00:45,793
+The actions follow: index-linked
+avionics renewals, and a fresh
+
+12
+00:00:45,793 --> 00:00:47,615
+look at currency assumptions.
+
+13
+00:00:47,755 --> 00:00:55,544
+The EV brief shows electrified car
+imports up 165%, 93% from China.
+
+14
+00:00:56,245 --> 00:01:00,874
+Four companion reports run on labeled
+synthetic data, so their figures show
+
+15
+00:01:00,874 --> 00:01:02,664
+the method, not real results.
+
+16
+00:01:03,564 --> 00:01:06,454
+Procurement Market Briefs. Signal & Structure.
