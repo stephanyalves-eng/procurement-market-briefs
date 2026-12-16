@@ -426,3 +426,19 @@ QN300423,Q2,2026-10-28,,Aberta,4500011222,F1101,PN-46S1018,Dano no transporte,1,
 QN300424,Q2,2026-10-28,,Aberta,4500011249,F1052,PN-18M1428,Reprovação na inspeção de recebimento,2,8,Sucata,Embalagem,2026-11-17
 QN300425,Q2,2026-10-13,2026-10-21,Encerrada,4500011371,F1163,PN-13Z1233,Revisão de peça superada,1,5,Devolução ao fornecedor,Subfornecedor,2026-10-21
 QN300426,Q3,2026-11-02,,Aberta,4500010473,F1099,PN-83F1395,Divergência de documentação (CoC/FAI),1,1,Devolução ao fornecedor,Documentação,2026-11-03
+QN300427,Q2,2026-11-18,,Aberta,4500009810,F1123,PN-40R1615,Reprovação na inspeção de recebimento,3,7,Retrabalho pelo fornecedor,Subfornecedor,2026-12-16
+QN300428,Q2,2026-11-07,,Aberta,4500009815,F1196,PN-39Q1380,Dano no transporte,2,5,Devolução ao fornecedor,Processo do fornecedor,2026-12-03
+QN300429,Q2,2026-11-29,,Aberta,4500009954,F1196,PN-39Q1380,Certificação do fabricante ausente,1,3,Devolução ao fornecedor,Embalagem,2026-12-15
+QN300430,Q2,2026-11-04,,Aberta,4500010478,F1173,PN-79R1069,Revisão de peça superada,2,5,Uso como está (concessão),Documentação,2026-11-20
+QN300431,Q2,2026-11-23,,Aberta,4500010489,F1173,PN-79R1069,Reprovação na inspeção de recebimento,2,6,Uso como está (concessão),Processo do fornecedor,2026-12-07
+QN300432,Q2,2026-11-20,,Aberta,4500010682,F1038,PN-82C1132,Certificação do fabricante ausente,2,6,Devolução ao fornecedor,Documentação,2026-12-29
+QN300433,Q2,2026-11-09,,Aberta,4500010838,F1193,PN-89S1096,Reprovação na inspeção de recebimento,1,3,Devolução ao fornecedor,Embalagem,2026-11-12
+QN300434,Q2,2026-11-05,,Aberta,4500010874,F1134,PN-75M1038,Revisão de peça superada,2,8,Retrabalho pelo fornecedor,Subfornecedor,2026-11-22
+QN300435,Q2,2026-11-16,,Aberta,4500011047,F1020,PN-13T1617,Certificação do fabricante ausente,1,3,Devolução ao fornecedor,Subfornecedor,2026-12-23
+QN300436,Q2,2026-11-04,,Aberta,4500011117,F1112,PN-91U1462,Dano no transporte,1,1,Devolução ao fornecedor,Embalagem,2026-11-21
+QN300437,Q2,2026-11-06,,Aberta,4500011197,F1101,PN-88V1359,Certificação do fabricante ausente,1,7,Retrabalho pelo fornecedor,Embalagem,2026-11-08
+QN300438,Q2,2026-11-09,,Aberta,4500011219,F1090,PN-64W1568,Certificação do fabricante ausente,1,7,Devolução ao fornecedor,Subfornecedor,2026-11-23
+QN300439,Q2,2026-11-14,,Aberta,4500011228,F1120,PN-67Y1518,Reprovação na inspeção de recebimento,1,8,Devolução ao fornecedor,Controle de revisão,2026-12-19
+QN300440,Q2,2026-11-30,,Aberta,4500011540,F1111,PN-40E1056,Certificação do fabricante ausente,1,10,Devolução ao fornecedor,Controle de revisão,2026-12-12
+QN300441,Q2,2026-12-03,,Aberta,4500011548,F1111,PN-92X1309,Reprovação na inspeção de recebimento,3,7,Uso como está (concessão),Embalagem,2026-12-21
+QN300442,Q2,2026-11-30,,Aberta,4500011655,F1152,PN-97E1472,Reprovação na inspeção de recebimento,1,5,Retrabalho pelo fornecedor,Documentação,2026-12-19

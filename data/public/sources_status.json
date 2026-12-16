@@ -1,14 +1,14 @@
 {
   "bcb": {
-    "fetched_at": "2026-11-16",
+    "fetched_at": "2026-12-16T12:00:59Z",
     "published_at": null
   },
   "bls": {
-    "fetched_at": "2026-11-16",
+    "fetched_at": "2026-12-16T12:00:59Z",
     "published_at": null
   },
   "comex": {
-    "fetched_at": "2026-11-16",
-    "published_at": "2026-11-06"
+    "fetched_at": "2026-12-16T12:04:54Z",
+    "published_at": "2026-12-04"
   }
 }

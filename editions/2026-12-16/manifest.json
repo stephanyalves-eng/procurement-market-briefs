@@ -1,0 +1,239 @@
+{
+  "edition": "2026-12-16",
+  "report_cutoff": "2026-11-30",
+  "fetch": "run",
+  "warnings": [],
+  "sources": {
+    "bcb_ptax_daily": {
+      "source": "bcb",
+      "file": "data/public/bcb_ptax_diaria.csv",
+      "source_period": "2026-12-15",
+      "expected_period": "2026-12-15",
+      "behind": false,
+      "ahead": false,
+      "status": "current",
+      "fetched_at": "2026-12-16T12:00:59Z",
+      "published_at": null,
+      "used_by": [
+        "aerospace"
+      ]
+    },
+    "bcb_ipca_monthly": {
+      "source": "bcb",
+      "file": "data/public/bcb_cambio_ipca_mensal.csv",
+      "source_period": "2026-11",
+      "expected_period": "2026-11",
+      "behind": false,
+      "ahead": false,
+      "status": "current",
+      "fetched_at": "2026-12-16T12:00:59Z",
+      "published_at": null,
+      "used_by": [
+        "aerospace",
+        "procurement"
+      ]
+    },
+    "bls_ppi": {
+      "source": "bls",
+      "file": "data/public/bls_ppi_aeroespacial_metais_mensal.csv",
+      "source_period": "2026-11",
+      "expected_period": "2026-11",
+      "behind": false,
+      "ahead": false,
+      "status": "current",
+      "fetched_at": "2026-12-16T12:00:59Z",
+      "published_at": null,
+      "used_by": [
+        "aerospace",
+        "procurement"
+      ]
+    },
+    "comex_aero": {
+      "source": "comex",
+      "file": "data/public/comex_aero_8807_8411.csv",
+      "source_period": "2026-11",
+      "expected_period": "2026-11",
+      "behind": false,
+      "ahead": false,
+      "status": "current",
+      "fetched_at": "2026-12-16T12:04:54Z",
+      "published_at": "2026-12-04",
+      "used_by": [
+        "aerospace"
+      ]
+    },
+    "comex_auto": {
+      "source": "comex",
+      "file": "data/public/comex_auto_8703_8708_8507.csv",
+      "source_period": "2026-11",
+      "expected_period": "2026-11",
+      "behind": false,
+      "ahead": false,
+      "status": "current",
+      "fetched_at": "2026-12-16T12:04:54Z",
+      "published_at": "2026-12-04",
+      "used_by": [
+        "ev",
+        "sqe"
+      ]
+    }
+  },
+  "briefs": {
+    "en": [
+      {
+        "name": "Aerospace_Supply_Market_Brief_2026-12-16",
+        "height": 1123,
+        "fit_level": 0,
+        "headline": "Aircraft parts demand up 8.8% and avionics prices up 22.3%, and a BRL 6% weaker than a year ago adds to import costs",
+        "g": 8.84,
+        "avionics_ppi": 22.31,
+        "usd": 5.7868,
+        "ptax_to": "2026-12-15",
+        "periods": {
+          "comex": "2026-11",
+          "ppi": "2026-11",
+          "ptax": "2026-12-15"
+        }
+      },
+      {
+        "name": "Monthly_Procurement_Performance_Report_2026-11",
+        "height": 1123,
+        "fit_level": 3,
+        "headline": "Savings are ahead of plan, but delivery is below target and quality is above target",
+        "savings_ytd_pct": 101.6,
+        "otd": 89.27,
+        "ppm": 12679,
+        "periods": {
+          "report_through": "2026-11-30"
+        }
+      },
+      {
+        "name": "Brazil_EV_Supply_Chain_Brief_2026-12-16",
+        "height": 1123,
+        "fit_level": 0,
+        "headline": "Electrified car imports rose 148% to 520k units, 92% from China, and spiked before every July tariff step. From 2027, localization is the only cost lever left",
+        "units": 519647,
+        "growth": 148.0,
+        "china": 92.5,
+        "periods": {
+          "comex": "2026-11"
+        }
+      },
+      {
+        "name": "Monthly_Supplier_Quality_Report_2026-11",
+        "height": 1123,
+        "fit_level": 0,
+        "headline": "Parts imported from China pushed incoming PPM above target, and wave 3 localization has only 59% of parts approved with 2 weeks to go",
+        "ppm": 615,
+        "wave": 3,
+        "ppap_approved_pct": 59.3,
+        "periods": {
+          "report_through": "2026-11-30"
+        }
+      },
+      {
+        "name": "Six_Sigma_Supplier_Quality_Report_2026-11",
+        "height": 1123,
+        "fit_level": 4,
+        "headline": "November's PPM rise is common-cause variation, so the gain has to come from the 3 active DMAIC projects, 2 of them behind plan",
+        "sigma": 4.73,
+        "cpk": 1.66,
+        "p_value": 0.0001,
+        "periods": {
+          "report_through": "2026-11-30"
+        }
+      },
+      {
+        "name": "Supplier_Non_Conformance_Report_2026-11",
+        "height": 1123,
+        "fit_level": 0,
+        "headline": "52 supplier non-conformances in November, up from 37; dimensional out of tolerance leads, and the Method category explains 28% of the root causes found",
+        "ncs": 52,
+        "top_defect": "Dimensional out of tolerance",
+        "top_cause": "Packaging specification not adapted to the route",
+        "top_6m": "Method",
+        "periods": {
+          "report_through": "2026-11-30"
+        }
+      }
+    ],
+    "pt": [
+      {
+        "name": "Brief_Mercado_Aeroespacial_2026-12-16",
+        "height": 1123,
+        "fit_level": 2,
+        "headline": "Demanda por peças aeronáuticas sobe 8,8% e preço de aviônica sobe 22,3%, e um real 6% mais fraco que há um ano pesa no custo de importação",
+        "g": 8.84,
+        "avionics_ppi": 22.31,
+        "usd": 5.7868,
+        "ptax_to": "2026-12-15",
+        "periods": {
+          "comex": "2026-11",
+          "ppi": "2026-11",
+          "ptax": "2026-12-15"
+        }
+      },
+      {
+        "name": "Relatorio_Mensal_Performance_Compras_2026-11",
+        "height": 1123,
+        "fit_level": 3,
+        "headline": "Savings acima do plano, mas a entrega está abaixo da meta e a qualidade está acima da meta",
+        "savings_ytd_pct": 101.6,
+        "otd": 89.27,
+        "ppm": 12679,
+        "periods": {
+          "report_through": "2026-11-30"
+        }
+      },
+      {
+        "name": "Brief_Cadeia_Veiculos_Eletricos_2026-12-16",
+        "height": 1123,
+        "fit_level": 1,
+        "headline": "Importação de carros eletrificados sobe 148% para 520 mil unidades, 92% da China, com picos antes de cada aumento de imposto em julho. A partir de 2027, nacionalizar é a alavanca de custo que resta",
+        "units": 519647,
+        "growth": 148.0,
+        "china": 92.5,
+        "periods": {
+          "comex": "2026-11"
+        }
+      },
+      {
+        "name": "Relatorio_Mensal_Qualidade_Fornecedores_2026-11",
+        "height": 1123,
+        "fit_level": 3,
+        "headline": "Peças importadas da China levaram o PPM para cima da meta, e a onda 3 tem só 59% das peças aprovadas a 2 semanas do prazo",
+        "ppm": 615,
+        "wave": 3,
+        "ppap_approved_pct": 59.3,
+        "periods": {
+          "report_through": "2026-11-30"
+        }
+      },
+      {
+        "name": "Relatorio_Six_Sigma_Qualidade_Fornecedores_2026-11",
+        "height": 1123,
+        "fit_level": 3,
+        "headline": "A alta do PPM em novembro é variação de causa comum, então o ganho tem de vir dos 3 projetos DMAIC ativos, 2 deles atrasados",
+        "sigma": 4.73,
+        "cpk": 1.66,
+        "p_value": 0.0001,
+        "periods": {
+          "report_through": "2026-11-30"
+        }
+      },
+      {
+        "name": "Relatorio_Nao_Conformidades_Fornecedores_2026-11",
+        "height": 1123,
+        "fit_level": 0,
+        "headline": "52 não conformidades em novembro (37 em outubro); dimensional fora de tolerância lidera e Método explica 28% das causas raiz",
+        "ncs": 52,
+        "top_defect": "Dimensional out of tolerance",
+        "top_cause": "Packaging specification not adapted to the route",
+        "top_6m": "Method",
+        "periods": {
+          "report_through": "2026-11-30"
+        }
+      }
+    ]
+  }
+}

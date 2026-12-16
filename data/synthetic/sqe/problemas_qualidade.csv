@@ -362,7 +362,7 @@ QI-25359,2026-08-08 08:00,B04,BR,Appearance and paint,Incoming inspection,5,19.6
 QI-25360,2026-08-08 08:00,S08,CN,Wrong revision (ECN not communicated),Incoming inspection,5,17.5,2026-08-09 01:32,2026-09-07 00:00,264.26,0.0,Closed,Man,Old drawing used at the supplier
 QI-25361,2026-08-12 08:00,S10,CN,Labeling and documentation,Assembly line,12,12.5,2026-08-12 20:29,2026-09-19 00:00,5362.18,0.0,Closed,Method,Label and document template not standardized
 QI-25362,2026-08-13 08:00,S04,CN,Packaging and transport damage,Incoming inspection,17,16.8,2026-08-14 00:50,2026-09-30 00:00,1422.09,1396.12,Closed,Man,Incorrect stacking or handling
-QI-25363,2026-08-14 08:00,B04,BR,Packaging and transport damage,Assembly line,4,7.2,2026-08-14 15:11,,8796.27,0.0,Open,Under investigation,Under investigation
+QI-25363,2026-08-14 08:00,B04,BR,Packaging and transport damage,Assembly line,4,7.2,2026-08-14 15:11,2026-11-08 00:00,8796.27,0.0,Closed,Method,Packaging specification not adapted to the route
 QI-25364,2026-08-16 08:00,S07,CN,Labeling and documentation,Assembly line,11,12.7,2026-08-16 20:41,2026-08-22 00:00,14825.28,14511.8,Closed,Method,Label and document template not standardized
 QI-25365,2026-08-18 08:00,B06,BR,Functional or electrical test failure,Incoming inspection,2,14.8,2026-08-18 22:47,2026-09-08 00:00,143.13,94.55,Closed,Material,Defective sub-component from a sub-supplier
 QI-25366,2026-08-18 08:00,S09,CN,Labeling and documentation,Assembly line,26,12.3,2026-08-18 20:18,2026-09-11 00:00,14211.29,14155.9,Closed,Man,Manual labeling error
@@ -373,7 +373,7 @@ QI-25370,2026-08-24 08:00,S07,CN,Wrong revision (ECN not communicated),Assembly 
 QI-25371,2026-08-25 08:00,B01,BR,Weld and joining,Assembly line,1,15.1,2026-08-25 23:08,2026-09-09 00:00,12687.52,10288.72,Closed,Machine,Welding parameters drifting
 QI-25372,2026-08-25 08:00,S12,CN,Corrosion after sea transport,Incoming inspection,9,16.3,2026-08-26 00:15,2026-10-03 00:00,776.17,732.19,Closed,Environment,Humidity in containers on long voyages
 QI-25373,2026-08-27 08:00,S02,CN,Dimensional out of tolerance,Incoming inspection,15,19.3,2026-08-28 03:19,2026-10-15 00:00,705.39,0.0,Closed,Measurement,Gauge or measurement method not validated
-QI-25374,2026-08-28 08:00,B04,BR,Missing or incomplete PPAP documentation,Incoming inspection,4,4.9,2026-08-28 12:55,,121.77,114.61,Open,Under investigation,Under investigation
+QI-25374,2026-08-28 08:00,B04,BR,Missing or incomplete PPAP documentation,Incoming inspection,4,4.9,2026-08-28 12:55,2026-11-02 00:00,121.77,114.61,Closed,Man,New supplier unfamiliar with PPAP requirements
 QI-25375,2026-08-31 08:00,O02,OT,Packaging and transport damage,Incoming inspection,11,6.7,2026-08-31 14:43,2026-10-12 00:00,1302.3,1260.15,Closed,Method,Packaging specification not adapted to the route
 QI-25376,2026-08-31 08:00,B04,BR,Weld and joining,Incoming inspection,1,5.5,2026-08-31 13:32,2026-09-16 00:00,93.24,0.0,Closed,Machine,Welding parameters drifting
 QI-25377,2026-08-31 08:00,S05,CN,Corrosion after sea transport,Assembly line,12,39.5,2026-09-01 23:27,2026-09-08 00:00,19832.25,0.0,Closed,Environment,Humidity in containers on long voyages
@@ -385,7 +385,7 @@ QI-25382,2026-09-11 08:00,B04,BR,Dimensional out of tolerance,Incoming inspectio
 QI-25383,2026-09-15 08:00,S08,CN,Packaging and transport damage,Incoming inspection,9,41.6,2026-09-17 01:33,2026-10-10 00:00,364.55,282.09,Closed,Man,Incorrect stacking or handling
 QI-25384,2026-09-16 08:00,B04,BR,Functional or electrical test failure,Incoming inspection,11,6.2,2026-09-16 14:12,2026-10-16 00:00,534.63,387.42,Closed,Material,Defective sub-component from a sub-supplier
 QI-25385,2026-09-17 08:00,B04,BR,Functional or electrical test failure,Assembly line,7,6.1,2026-09-17 14:03,2026-10-10 00:00,7603.87,4855.01,Closed,Machine,Test station out of calibration
-QI-25386,2026-09-17 08:00,S06,CN,Labeling and documentation,Incoming inspection,5,14.8,2026-09-17 22:48,,247.48,0.0,Open,Under investigation,Under investigation
+QI-25386,2026-09-17 08:00,S06,CN,Labeling and documentation,Incoming inspection,5,14.8,2026-09-17 22:48,2026-11-05 00:00,247.48,0.0,Closed,Man,Manual labeling error
 QI-25387,2026-09-18 08:00,B05,BR,Packaging and transport damage,Incoming inspection,1,7.6,2026-09-18 15:36,2026-10-03 00:00,67.5,47.86,Closed,Method,Packaging specification not adapted to the route
 QI-25388,2026-09-22 08:00,B06,BR,Packaging and transport damage,Incoming inspection,8,23.1,2026-09-23 07:08,2026-10-23 00:00,713.02,649.97,Closed,Method,Packaging specification not adapted to the route
 QI-25389,2026-09-24 08:00,B06,BR,Dimensional out of tolerance,Incoming inspection,1,8.0,2026-09-24 15:58,2026-10-10 00:00,61.12,56.07,Closed,Method,Process parameters not frozen after launch
@@ -394,42 +394,94 @@ QI-25391,2026-09-25 08:00,S12,CN,Corrosion after sea transport,Incoming inspecti
 QI-25392,2026-09-26 08:00,S04,CN,Corrosion after sea transport,Assembly line,21,49.8,2026-09-28 09:48,2026-10-01 00:00,13564.75,0.0,Closed,Environment,Humidity in containers on long voyages
 QI-25393,2026-09-26 08:00,S01,CN,Labeling and documentation,Incoming inspection,5,15.2,2026-09-26 23:14,2026-10-09 00:00,392.18,0.0,Closed,Method,Label and document template not standardized
 QI-25394,2026-09-29 08:00,B01,BR,Weld and joining,Incoming inspection,4,7.1,2026-09-29 15:07,2026-10-14 00:00,162.2,118.7,Closed,Machine,Welding parameters drifting
-QI-25395,2026-09-29 08:00,B05,BR,Functional or electrical test failure,Incoming inspection,14,12.1,2026-09-29 20:03,,647.03,391.39,Open,Under investigation,Under investigation
+QI-25395,2026-09-29 08:00,B05,BR,Functional or electrical test failure,Incoming inspection,14,12.1,2026-09-29 20:03,2026-11-16 00:00,647.03,391.39,Closed,Material,Defective sub-component from a sub-supplier
 QI-25396,2026-09-30 08:00,B06,BR,Weld and joining,Assembly line,2,18.5,2026-10-01 02:32,2026-10-20 00:00,10202.34,8219.16,Closed,Man,Welder qualification not verified
 QI-25397,2026-10-02 08:00,B02,BR,Dimensional out of tolerance,Incoming inspection,4,28.5,2026-10-03 12:28,2026-10-10 00:00,431.26,277.11,Closed,Machine,Worn tooling or fixture
 QI-25398,2026-10-06 08:00,B03,BR,Packaging and transport damage,Assembly line,5,5.8,2026-10-06 13:47,2026-10-24 00:00,16094.15,11262.82,Closed,Method,Packaging specification not adapted to the route
-QI-25399,2026-10-07 08:00,B06,BR,Dimensional out of tolerance,Assembly line,11,11.2,2026-10-07 19:14,,10858.59,9799.95,Open,Under investigation,Under investigation
+QI-25399,2026-10-07 08:00,B06,BR,Dimensional out of tolerance,Assembly line,11,11.2,2026-10-07 19:14,2026-11-01 00:00,10858.59,9799.95,Closed,Machine,Worn tooling or fixture
 QI-25400,2026-10-07 08:00,S05,CN,Dimensional out of tolerance,Field,13,24.8,2026-10-08 08:46,2026-10-19 00:00,47931.23,0.0,Closed,Machine,Worn tooling or fixture
 QI-25401,2026-10-11 08:00,B05,BR,Packaging and transport damage,Incoming inspection,10,16.4,2026-10-12 00:25,2026-10-28 00:00,651.01,540.13,Closed,Man,Incorrect stacking or handling
 QI-25402,2026-10-12 08:00,S11,CN,Corrosion after sea transport,Incoming inspection,21,12.6,2026-10-12 20:35,2026-10-31 00:00,2523.24,1934.93,Closed,Environment,Humidity in containers on long voyages
 QI-25403,2026-10-12 08:00,B02,BR,Appearance and paint,Incoming inspection,9,12.6,2026-10-12 20:33,2026-10-26 00:00,403.27,387.2,Closed,Machine,Paint line parameters unstable
-QI-25404,2026-10-13 08:00,B06,BR,Functional or electrical test failure,Incoming inspection,9,10.6,2026-10-13 18:34,,968.08,805.24,Open,Under investigation,Under investigation
+QI-25404,2026-10-13 08:00,B06,BR,Functional or electrical test failure,Incoming inspection,9,10.6,2026-10-13 18:34,2026-11-13 00:00,968.08,805.24,Closed,Material,Defective sub-component from a sub-supplier
 QI-25405,2026-10-14 08:00,B05,BR,Appearance and paint,Incoming inspection,5,17.0,2026-10-15 00:57,2026-10-28 00:00,371.84,337.36,Closed,Man,Operator not trained on the appearance standard
 QI-25406,2026-10-16 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,5,7.3,2026-10-16 15:15,,578.78,353.03,Open,Under investigation,Under investigation
 QI-25407,2026-10-16 08:00,S06,CN,Corrosion after sea transport,Incoming inspection,3,23.2,2026-10-17 07:10,2026-10-27 00:00,255.39,0.0,Closed,Environment,Humidity in containers on long voyages
-QI-25408,2026-10-16 08:00,B07,BR,Dimensional out of tolerance,Incoming inspection,4,29.6,2026-10-17 13:34,,175.07,162.63,Open,Under investigation,Under investigation
+QI-25408,2026-10-16 08:00,B07,BR,Dimensional out of tolerance,Incoming inspection,4,29.6,2026-10-17 13:34,2026-11-04 00:00,175.07,162.63,Closed,Measurement,Gauge or measurement method not validated
 QI-25409,2026-10-16 08:00,B07,BR,Dimensional out of tolerance,Incoming inspection,3,29.7,2026-10-17 13:44,2026-10-23 00:00,225.94,178.35,Closed,Machine,Worn tooling or fixture
-QI-25410,2026-10-16 08:00,B05,BR,Missing or incomplete PPAP documentation,Assembly line,1,18.5,2026-10-17 02:28,,14828.65,10945.71,Open,Under investigation,Under investigation
-QI-25411,2026-10-16 08:00,S02,CN,Corrosion after sea transport,Incoming inspection,11,32.0,2026-10-17 15:59,,334.01,298.16,Open,Under investigation,Under investigation
+QI-25410,2026-10-16 08:00,B05,BR,Missing or incomplete PPAP documentation,Assembly line,1,18.5,2026-10-17 02:28,2026-11-28 00:00,14828.65,10945.71,Closed,Method,PPAP checklist not followed
+QI-25411,2026-10-16 08:00,S02,CN,Corrosion after sea transport,Incoming inspection,11,32.0,2026-10-17 15:59,2026-11-08 00:00,334.01,298.16,Closed,Material,Packaging without corrosion inhibitor
 QI-25412,2026-10-17 08:00,S07,CN,Wrong revision (ECN not communicated),Incoming inspection,5,15.0,2026-10-17 22:57,2026-10-25 00:00,514.75,0.0,Closed,Method,Engineering change not communicated to the supplier
-QI-25413,2026-10-17 08:00,S08,CN,Packaging and transport damage,Assembly line,12,21.8,2026-10-18 05:48,,22317.62,0.0,Open,Under investigation,Under investigation
-QI-25414,2026-10-20 08:00,B10,BR,Appearance and paint,Incoming inspection,3,9.3,2026-10-20 17:19,,198.16,146.1,Open,Under investigation,Under investigation
+QI-25413,2026-10-17 08:00,S08,CN,Packaging and transport damage,Assembly line,12,21.8,2026-10-18 05:48,2026-11-12 00:00,22317.62,0.0,Closed,Method,Packaging specification not adapted to the route
+QI-25414,2026-10-20 08:00,B10,BR,Appearance and paint,Incoming inspection,3,9.3,2026-10-20 17:19,2026-11-14 00:00,198.16,146.1,Closed,Man,Operator not trained on the appearance standard
 QI-25415,2026-10-21 08:00,S05,CN,Wrong revision (ECN not communicated),Incoming inspection,8,48.8,2026-10-23 08:48,2026-10-29 00:00,352.48,0.0,Closed,Man,Old drawing used at the supplier
-QI-25416,2026-10-21 08:00,B11,BR,Appearance and paint,Incoming inspection,8,8.2,2026-10-21 16:12,,207.2,177.22,Open,Under investigation,Under investigation
+QI-25416,2026-10-21 08:00,B11,BR,Appearance and paint,Incoming inspection,8,8.2,2026-10-21 16:12,2026-11-14 00:00,207.2,177.22,Closed,Machine,Paint line parameters unstable
 QI-25417,2026-10-22 08:00,B09,BR,Missing or incomplete PPAP documentation,Assembly line,14,26.4,2026-10-23 10:26,,8931.95,8133.48,Open,Under investigation,Under investigation
-QI-25418,2026-10-22 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,2,4.5,2026-10-22 12:30,,111.58,77.41,Open,Under investigation,Under investigation
-QI-25419,2026-10-23 08:00,B10,BR,Packaging and transport damage,Incoming inspection,5,15.1,2026-10-23 23:06,,407.33,352.89,Open,Under investigation,Under investigation
-QI-25420,2026-10-23 08:00,B12,BR,Packaging and transport damage,Incoming inspection,3,9.2,2026-10-23 17:11,,168.72,102.3,Open,Under investigation,Under investigation
-QI-25421,2026-10-23 08:00,B10,BR,Weld and joining,Incoming inspection,10,4.6,2026-10-23 12:37,,1075.89,928.1,Open,Under investigation,Under investigation
-QI-25422,2026-10-24 08:00,S10,CN,Labeling and documentation,Field,2,14.0,2026-10-24 22:01,,33945.74,0.0,Open,Under investigation,Under investigation
-QI-25423,2026-10-25 08:00,B05,BR,Missing or incomplete PPAP documentation,Assembly line,6,11.6,2026-10-25 19:38,,4854.98,3358.45,Open,Under investigation,Under investigation
+QI-25418,2026-10-22 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,2,4.5,2026-10-22 12:30,2026-11-17 00:00,111.58,77.41,Closed,Method,Process parameters not frozen after launch
+QI-25419,2026-10-23 08:00,B10,BR,Packaging and transport damage,Incoming inspection,5,15.1,2026-10-23 23:06,2026-11-29 00:00,407.33,352.89,Closed,Method,Packaging specification not adapted to the route
+QI-25420,2026-10-23 08:00,B12,BR,Packaging and transport damage,Incoming inspection,3,9.2,2026-10-23 17:11,2026-11-08 00:00,168.72,102.3,Closed,Man,Incorrect stacking or handling
+QI-25421,2026-10-23 08:00,B10,BR,Weld and joining,Incoming inspection,10,4.6,2026-10-23 12:37,2026-11-10 00:00,1075.89,928.1,Closed,Man,Welder qualification not verified
+QI-25422,2026-10-24 08:00,S10,CN,Labeling and documentation,Field,2,14.0,2026-10-24 22:01,2026-11-13 00:00,33945.74,0.0,Closed,Method,Label and document template not standardized
+QI-25423,2026-10-25 08:00,B05,BR,Missing or incomplete PPAP documentation,Assembly line,6,11.6,2026-10-25 19:38,2026-11-25 00:00,4854.98,3358.45,Closed,Method,PPAP checklist not followed
 QI-25424,2026-10-25 08:00,B11,BR,Dimensional out of tolerance,Assembly line,12,9.3,2026-10-25 17:17,2026-10-31 00:00,16664.54,13272.51,Closed,Method,Process parameters not frozen after launch
-QI-25425,2026-10-26 08:00,B07,BR,Weld and joining,Incoming inspection,2,8.7,2026-10-26 16:40,,220.26,0.0,Open,Under investigation,Under investigation
-QI-25426,2026-10-26 08:00,B11,BR,Appearance and paint,Incoming inspection,15,12.3,2026-10-26 20:19,,943.74,907.6,Open,Under investigation,Under investigation
-QI-25427,2026-10-26 08:00,B11,BR,Packaging and transport damage,Incoming inspection,9,23.5,2026-10-27 07:31,,942.6,571.69,Open,Under investigation,Under investigation
-QI-25428,2026-10-27 08:00,B11,BR,Missing or incomplete PPAP documentation,Assembly line,8,12.2,2026-10-27 20:14,,12088.2,11934.11,Open,Under investigation,Under investigation
-QI-25429,2026-10-28 08:00,B01,BR,Missing or incomplete PPAP documentation,Incoming inspection,3,20.5,2026-10-29 04:29,,166.48,138.22,Open,Under investigation,Under investigation
-QI-25430,2026-10-29 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,1,13.9,2026-10-29 21:55,,88.15,0.0,Open,Under investigation,Under investigation
-QI-25431,2026-10-31 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,10,6.4,2026-10-31 14:23,,649.64,601.35,Open,Under investigation,Under investigation
-QI-25432,2026-10-31 08:00,B03,BR,Dimensional out of tolerance,Incoming inspection,12,,,,304.15,200.47,Open,Under investigation,Under investigation
+QI-25425,2026-10-26 08:00,B07,BR,Weld and joining,Incoming inspection,2,8.7,2026-10-26 16:40,2026-11-01 00:00,220.26,0.0,Closed,Man,Welder qualification not verified
+QI-25426,2026-10-26 08:00,B11,BR,Appearance and paint,Incoming inspection,15,12.3,2026-10-26 20:19,2026-11-13 00:00,943.74,907.6,Closed,Machine,Paint line parameters unstable
+QI-25427,2026-10-26 08:00,B11,BR,Packaging and transport damage,Incoming inspection,9,23.5,2026-10-27 07:31,2026-11-29 00:00,942.6,571.69,Closed,Method,Packaging specification not adapted to the route
+QI-25428,2026-10-27 08:00,B11,BR,Missing or incomplete PPAP documentation,Assembly line,8,12.2,2026-10-27 20:14,2026-11-23 00:00,12088.2,11934.11,Closed,Method,PPAP checklist not followed
+QI-25429,2026-10-28 08:00,B01,BR,Missing or incomplete PPAP documentation,Incoming inspection,3,20.5,2026-10-29 04:29,2026-11-19 00:00,166.48,138.22,Closed,Method,PPAP checklist not followed
+QI-25430,2026-10-29 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,1,13.9,2026-10-29 21:55,2026-11-24 00:00,88.15,0.0,Closed,Machine,Worn tooling or fixture
+QI-25431,2026-10-31 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,10,6.4,2026-10-31 14:23,2026-11-26 00:00,649.64,601.35,Closed,Machine,Worn tooling or fixture
+QI-25432,2026-10-31 08:00,B03,BR,Dimensional out of tolerance,Incoming inspection,12,16.5,2026-11-01 00:31,,304.15,200.47,Open,Under investigation,Under investigation
 QI-25433,2026-10-31 08:00,B09,BR,Weld and joining,Incoming inspection,4,6.4,2026-10-31 14:21,,395.58,0.0,Open,Under investigation,Under investigation
+QI-25434,2026-11-01 08:00,B12,BR,Dimensional out of tolerance,Incoming inspection,8,6.0,2026-11-01 14:01,,868.98,0.0,Open,Under investigation,Under investigation
+QI-25435,2026-11-03 08:00,O01,OT,Labeling and documentation,Incoming inspection,30,8.3,2026-11-03 16:20,2026-11-09 00:00,2247.71,0.0,Closed,Man,Manual labeling error
+QI-25436,2026-11-03 08:00,B09,BR,Dimensional out of tolerance,Assembly line,6,8.1,2026-11-03 16:08,,11039.07,7783.92,Open,Under investigation,Under investigation
+QI-25437,2026-11-03 08:00,B01,BR,Functional or electrical test failure,Incoming inspection,4,19.4,2026-11-04 03:23,2026-11-11 00:00,230.27,190.31,Closed,Machine,Test station out of calibration
+QI-25438,2026-11-04 08:00,B11,BR,Functional or electrical test failure,Assembly line,8,35.5,2026-11-05 19:28,2026-11-21 00:00,15784.84,0.0,Closed,Machine,Test station out of calibration
+QI-25439,2026-11-05 08:00,B08,BR,Missing or incomplete PPAP documentation,Incoming inspection,2,12.7,2026-11-05 20:43,,148.65,0.0,Open,Under investigation,Under investigation
+QI-25440,2026-11-05 08:00,B11,BR,Dimensional out of tolerance,Assembly line,3,12.7,2026-11-05 20:42,2026-11-11 00:00,10896.92,7395.94,Closed,Measurement,Gauge or measurement method not validated
+QI-25441,2026-11-05 08:00,B09,BR,Packaging and transport damage,Assembly line,8,6.8,2026-11-05 14:49,,15522.39,11090.37,Open,Under investigation,Under investigation
+QI-25442,2026-11-06 08:00,S08,CN,Labeling and documentation,Field,7,36.0,2026-11-07 19:57,,35739.81,0.0,Open,Under investigation,Under investigation
+QI-25443,2026-11-06 08:00,B09,BR,Dimensional out of tolerance,Assembly line,7,5.2,2026-11-06 13:12,2026-11-17 00:00,5149.26,0.0,Closed,Method,Process parameters not frozen after launch
+QI-25444,2026-11-06 08:00,S09,CN,Functional or electrical test failure,Incoming inspection,25,21.7,2026-11-07 05:44,2026-11-23 00:00,3442.34,0.0,Closed,Material,Defective sub-component from a sub-supplier
+QI-25445,2026-11-06 08:00,B08,BR,Weld and joining,Assembly line,11,6.7,2026-11-06 14:41,,14968.12,0.0,Open,Under investigation,Under investigation
+QI-25446,2026-11-07 08:00,B07,BR,Weld and joining,Assembly line,2,7.1,2026-11-07 15:06,,12316.67,11453.48,Open,Under investigation,Under investigation
+QI-25447,2026-11-07 08:00,B05,BR,Dimensional out of tolerance,Incoming inspection,4,7.2,2026-11-07 15:12,2026-11-25 00:00,541.49,504.79,Closed,Machine,Worn tooling or fixture
+QI-25448,2026-11-08 08:00,S01,CN,Functional or electrical test failure,Incoming inspection,34,70.3,2026-11-11 06:18,,2464.64,2297.69,Open,Under investigation,Under investigation
+QI-25449,2026-11-09 08:00,S08,CN,Packaging and transport damage,Assembly line,21,8.8,2026-11-09 16:45,2026-11-29 00:00,15629.19,0.0,Closed,Method,Packaging specification not adapted to the route
+QI-25450,2026-11-09 08:00,B11,BR,Dimensional out of tolerance,Incoming inspection,2,11.7,2026-11-09 19:41,2026-11-22 00:00,86.62,67.92,Closed,Measurement,Gauge or measurement method not validated
+QI-25451,2026-11-12 08:00,S02,CN,Corrosion after sea transport,Field,35,36.0,2026-11-13 19:59,2026-11-23 00:00,26995.06,0.0,Closed,Material,Packaging without corrosion inhibitor
+QI-25452,2026-11-12 08:00,B12,BR,Dimensional out of tolerance,Incoming inspection,11,11.4,2026-11-12 19:26,,693.4,613.08,Open,Under investigation,Under investigation
+QI-25453,2026-11-12 08:00,B05,BR,Appearance and paint,Incoming inspection,7,16.5,2026-11-13 00:31,,641.83,626.49,Open,Under investigation,Under investigation
+QI-25454,2026-11-12 08:00,B08,BR,Packaging and transport damage,Incoming inspection,9,5.7,2026-11-12 13:44,,792.25,0.0,Open,Under investigation,Under investigation
+QI-25455,2026-11-13 08:00,S01,CN,Packaging and transport damage,Assembly line,17,23.1,2026-11-14 07:07,2026-11-23 00:00,21908.29,16453.91,Closed,Man,Incorrect stacking or handling
+QI-25456,2026-11-13 08:00,B11,BR,Packaging and transport damage,Assembly line,6,18.5,2026-11-14 02:29,2026-11-22 00:00,17512.31,17419.61,Closed,Method,Packaging specification not adapted to the route
+QI-25457,2026-11-13 08:00,B08,BR,Appearance and paint,Assembly line,12,13.9,2026-11-13 21:53,2026-11-25 00:00,16654.87,15205.5,Closed,Machine,Paint line parameters unstable
+QI-25458,2026-11-14 08:00,B03,BR,Appearance and paint,Incoming inspection,2,8.5,2026-11-14 16:32,2026-11-28 00:00,152.01,107.82,Closed,Machine,Paint line parameters unstable
+QI-25459,2026-11-15 08:00,B12,BR,Missing or incomplete PPAP documentation,Incoming inspection,10,14.1,2026-11-15 22:03,,1041.97,0.0,Open,Under investigation,Under investigation
+QI-25460,2026-11-15 08:00,B12,BR,Dimensional out of tolerance,Incoming inspection,4,8.6,2026-11-15 16:35,,423.75,317.59,Open,Under investigation,Under investigation
+QI-25461,2026-11-15 08:00,B11,BR,Appearance and paint,Incoming inspection,3,20.0,2026-11-16 04:02,2026-11-24 00:00,231.95,228.17,Closed,Machine,Paint line parameters unstable
+QI-25462,2026-11-16 08:00,B09,BR,Dimensional out of tolerance,Assembly line,4,14.0,2026-11-16 22:02,,17878.72,13942.89,Open,Under investigation,Under investigation
+QI-25463,2026-11-16 08:00,B05,BR,Missing or incomplete PPAP documentation,Incoming inspection,3,14.7,2026-11-16 22:42,,396.53,361.63,Open,Under investigation,Under investigation
+QI-25464,2026-11-16 08:00,B05,BR,Weld and joining,Assembly line,11,11.0,2026-11-16 18:59,2026-11-22 00:00,14798.13,11547.02,Closed,Machine,Welding parameters drifting
+QI-25465,2026-11-16 08:00,B12,BR,Dimensional out of tolerance,Incoming inspection,8,44.4,2026-11-18 04:24,,509.03,469.94,Open,Under investigation,Under investigation
+QI-25466,2026-11-17 08:00,B08,BR,Dimensional out of tolerance,Incoming inspection,4,18.8,2026-11-18 02:50,,146.19,121.52,Open,Under investigation,Under investigation
+QI-25467,2026-11-18 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,17,22.1,2026-11-19 06:03,,860.54,601.79,Open,Under investigation,Under investigation
+QI-25468,2026-11-19 08:00,B05,BR,Weld and joining,Incoming inspection,8,17.9,2026-11-20 01:56,,301.6,292.81,Open,Under investigation,Under investigation
+QI-25469,2026-11-19 08:00,B09,BR,Dimensional out of tolerance,Incoming inspection,9,15.6,2026-11-19 23:38,,688.68,479.41,Open,Under investigation,Under investigation
+QI-25470,2026-11-20 08:00,B05,BR,Functional or electrical test failure,Incoming inspection,10,24.7,2026-11-21 08:40,,1086.98,756.73,Open,Under investigation,Under investigation
+QI-25471,2026-11-20 08:00,B01,BR,Packaging and transport damage,Incoming inspection,2,7.8,2026-11-20 15:46,,218.28,201.56,Open,Under investigation,Under investigation
+QI-25472,2026-11-21 08:00,B07,BR,Weld and joining,Assembly line,2,21.8,2026-11-22 05:50,,16480.78,10664.85,Open,Under investigation,Under investigation
+QI-25473,2026-11-22 08:00,S09,CN,Packaging and transport damage,Incoming inspection,15,30.9,2026-11-23 14:51,,1538.44,1097.55,Open,Under investigation,Under investigation
+QI-25474,2026-11-22 08:00,B05,BR,Dimensional out of tolerance,Incoming inspection,10,15.5,2026-11-22 23:31,,662.94,565.58,Open,Under investigation,Under investigation
+QI-25475,2026-11-23 08:00,B12,BR,Dimensional out of tolerance,Assembly line,14,6.2,2026-11-23 14:12,2026-11-30 00:00,22747.25,0.0,Closed,Machine,Worn tooling or fixture
+QI-25476,2026-11-23 08:00,B11,BR,Packaging and transport damage,Incoming inspection,11,22.7,2026-11-24 06:39,,1039.89,655.8,Open,Under investigation,Under investigation
+QI-25477,2026-11-24 08:00,B07,BR,Appearance and paint,Assembly line,9,4.8,2026-11-24 12:45,,8256.44,7234.53,Open,Under investigation,Under investigation
+QI-25478,2026-11-26 08:00,S08,CN,Corrosion after sea transport,Incoming inspection,5,18.1,2026-11-27 02:06,,473.73,389.9,Open,Under investigation,Under investigation
+QI-25479,2026-11-26 08:00,B11,BR,Dimensional out of tolerance,Incoming inspection,9,22.3,2026-11-27 06:16,,250.3,228.7,Open,Under investigation,Under investigation
+QI-25480,2026-11-28 08:00,B10,BR,Appearance and paint,Incoming inspection,9,11.1,2026-11-28 19:07,,466.08,370.91,Open,Under investigation,Under investigation
+QI-25481,2026-11-28 08:00,S01,CN,Corrosion after sea transport,Incoming inspection,40,21.7,2026-11-29 05:44,,4080.63,3647.68,Open,Under investigation,Under investigation
+QI-25482,2026-11-29 08:00,B04,BR,Missing or incomplete PPAP documentation,Incoming inspection,7,7.9,2026-11-29 15:52,,483.13,355.3,Open,Under investigation,Under investigation
+QI-25483,2026-11-29 08:00,S04,CN,Functional or electrical test failure,Assembly line,4,8.1,2026-11-29 16:05,,21400.3,16588.0,Open,Under investigation,Under investigation
+QI-25484,2026-11-29 08:00,S11,CN,Corrosion after sea transport,Incoming inspection,7,25.6,2026-11-30 09:36,,415.88,394.17,Open,Under investigation,Under investigation
+QI-25485,2026-11-30 08:00,B08,BR,Functional or electrical test failure,Incoming inspection,6,6.6,2026-11-30 14:36,,634.3,403.02,Open,Under investigation,Under investigation

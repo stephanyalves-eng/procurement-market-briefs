@@ -63,26 +63,26 @@ PPAP-061,3,B07,Battery pack assembly,BR-3000,2026-08-13,2026-09-28,2026-10-03,Ap
 PPAP-062,3,B08,Forged and machined chassis parts,BR-3001,2026-12-08,,,,
 PPAP-063,3,B09,Carpets and acoustics,BR-3002,2026-08-14,2026-10-19,2026-10-30,Interim approval,
 PPAP-064,3,B10,Fasteners,BR-3003,2026-08-18,2026-08-29,2026-09-06,Approved,2026-09-06
-PPAP-065,3,B11,Lighting,BR-3004,2026-08-10,2026-09-29,2026-10-06,Rejected,
+PPAP-065,3,B11,Lighting,BR-3004,2026-08-10,2026-09-29,2026-10-06,Rejected,2026-11-03
 PPAP-066,3,B12,Thermal management,BR-3005,2026-08-28,2026-09-27,2026-10-02,Approved,2026-10-02
 PPAP-067,3,B07,Battery pack assembly,BR-3006,2026-07-20,2026-08-13,2026-08-24,Rejected,2026-09-25
 PPAP-068,3,B08,Forged and machined chassis parts,BR-3007,2026-09-24,2026-10-20,2026-10-31,Approved,2026-10-31
 PPAP-069,3,B09,Carpets and acoustics,BR-3008,2026-10-28,,,,
 PPAP-070,3,B10,Fasteners,BR-3009,2026-07-09,2026-07-18,2026-07-28,Approved,2026-07-28
-PPAP-071,3,B11,Lighting,BR-3010,2026-11-02,,,,
-PPAP-072,3,B12,Thermal management,BR-3011,2026-11-26,,,,
+PPAP-071,3,B11,Lighting,BR-3010,2026-11-02,2026-11-24,,,
+PPAP-072,3,B12,Thermal management,BR-3011,2026-11-26,2026-11-29,,,
 PPAP-073,3,B07,Battery pack assembly,BR-3012,2026-11-08,,,,
 PPAP-074,3,B08,Forged and machined chassis parts,BR-3013,2026-06-06,2026-06-25,2026-07-08,Approved,2026-07-08
 PPAP-075,3,B09,Carpets and acoustics,BR-3014,2026-11-06,,,,
 PPAP-076,3,B10,Fasteners,BR-3015,2026-07-17,2026-08-14,2026-08-20,Interim approval,2026-09-27
 PPAP-077,3,B11,Lighting,BR-3016,2026-12-15,,,,
 PPAP-078,3,B12,Thermal management,BR-3017,2026-12-12,,,,
-PPAP-079,3,B07,Battery pack assembly,BR-3018,2026-10-12,,,,
-PPAP-080,3,B08,Forged and machined chassis parts,BR-3019,2026-11-12,,,,
+PPAP-079,3,B07,Battery pack assembly,BR-3018,2026-10-12,2026-11-13,2026-11-21,Approved,2026-11-21
+PPAP-080,3,B08,Forged and machined chassis parts,BR-3019,2026-11-12,2026-11-23,,,
 PPAP-081,3,B09,Carpets and acoustics,BR-3020,2026-08-09,2026-09-15,2026-09-24,Approved,2026-09-24
 PPAP-082,3,B10,Fasteners,BR-3021,2026-08-04,2026-09-11,2026-09-17,Approved,2026-09-17
-PPAP-083,3,B11,Lighting,BR-3022,2026-10-04,,,,
-PPAP-084,3,B12,Thermal management,BR-3023,2026-09-23,2026-10-31,,,
+PPAP-083,3,B11,Lighting,BR-3022,2026-10-04,2026-11-13,2026-11-23,Rejected,
+PPAP-084,3,B12,Thermal management,BR-3023,2026-09-23,2026-10-31,2026-11-06,Approved,2026-11-06
 PPAP-085,3,B07,Battery pack assembly,BR-3024,2026-07-24,2026-10-07,2026-10-16,Approved,2026-10-16
 PPAP-086,3,B08,Forged and machined chassis parts,BR-3025,2026-11-05,,,,
 PPAP-087,3,B09,Carpets and acoustics,BR-3026,2026-11-20,,,,
@@ -91,25 +91,25 @@ PPAP-089,3,B11,Lighting,BR-3028,2026-06-15,2026-07-26,2026-08-03,Approved,2026-0
 PPAP-090,3,B12,Thermal management,BR-3029,2026-11-27,,,,
 PPAP-091,3,B07,Battery pack assembly,BR-3030,2026-06-09,2026-08-03,2026-08-11,Approved,2026-08-11
 PPAP-092,3,B08,Forged and machined chassis parts,BR-3031,2026-08-22,2026-09-17,2026-10-02,Approved,2026-10-02
-PPAP-093,3,B09,Carpets and acoustics,BR-3032,2026-09-18,2026-10-04,2026-10-11,Interim approval,
+PPAP-093,3,B09,Carpets and acoustics,BR-3032,2026-09-18,2026-10-04,2026-10-11,Interim approval,2026-11-29
 PPAP-094,3,B10,Fasteners,BR-3033,2026-08-18,2026-08-18,2026-08-30,Rejected,2026-09-29
 PPAP-095,3,B11,Lighting,BR-3034,2026-12-04,,,,
 PPAP-096,3,B12,Thermal management,BR-3035,2026-09-17,2026-10-04,2026-10-15,Approved,2026-10-15
-PPAP-097,3,B07,Battery pack assembly,BR-3036,2026-08-29,2026-09-24,2026-10-03,Rejected,
+PPAP-097,3,B07,Battery pack assembly,BR-3036,2026-08-29,2026-09-24,2026-10-03,Rejected,2026-11-06
 PPAP-098,3,B08,Forged and machined chassis parts,BR-3037,2026-10-19,,,,
-PPAP-099,3,B09,Carpets and acoustics,BR-3038,2026-10-11,,,,
+PPAP-099,3,B09,Carpets and acoustics,BR-3038,2026-10-11,2026-11-08,2026-11-18,Approved,2026-11-18
 PPAP-100,3,B10,Fasteners,BR-3039,2026-08-14,2026-09-07,2026-09-20,Interim approval,2026-10-27
 PPAP-101,3,B11,Lighting,BR-3040,2026-12-04,,,,
 PPAP-102,3,B12,Thermal management,BR-3041,2026-06-03,2026-06-20,2026-07-02,Rejected,2026-07-28
 PPAP-103,3,B07,Battery pack assembly,BR-3042,2026-06-06,2026-07-12,2026-07-23,Interim approval,2026-08-27
-PPAP-104,3,B08,Forged and machined chassis parts,BR-3043,2026-08-30,2026-10-15,2026-10-22,Rejected,
-PPAP-105,3,B09,Carpets and acoustics,BR-3044,2026-11-15,,,,
+PPAP-104,3,B08,Forged and machined chassis parts,BR-3043,2026-08-30,2026-10-15,2026-10-22,Rejected,2026-11-18
+PPAP-105,3,B09,Carpets and acoustics,BR-3044,2026-11-15,2026-11-25,,,
 PPAP-106,3,B10,Fasteners,BR-3045,2026-11-29,,,,
 PPAP-107,3,B11,Lighting,BR-3046,2026-07-05,2026-08-03,2026-08-15,Approved,2026-08-15
 PPAP-108,3,B12,Thermal management,BR-3047,2026-07-19,2026-08-18,2026-08-24,Approved,2026-08-24
 PPAP-109,3,B07,Battery pack assembly,BR-3048,2026-07-12,2026-09-28,2026-10-04,Approved,2026-10-04
-PPAP-110,3,B08,Forged and machined chassis parts,BR-3049,2026-10-13,,,,
-PPAP-111,3,B09,Carpets and acoustics,BR-3050,2026-10-19,,,,
+PPAP-110,3,B08,Forged and machined chassis parts,BR-3049,2026-10-13,2026-11-29,,,
+PPAP-111,3,B09,Carpets and acoustics,BR-3050,2026-10-19,2026-11-13,2026-11-18,Rejected,
 PPAP-112,3,B10,Fasteners,BR-3051,2026-07-12,2026-08-09,2026-08-14,Rejected,2026-09-03
-PPAP-113,3,B11,Lighting,BR-3052,2026-09-20,2026-10-21,,,
+PPAP-113,3,B11,Lighting,BR-3052,2026-09-20,2026-10-21,2026-11-02,Approved,2026-11-02
 PPAP-114,3,B12,Thermal management,BR-3053,2026-09-23,2026-10-19,2026-10-30,Interim approval,
